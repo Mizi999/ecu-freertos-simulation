@@ -100,9 +100,7 @@ docs/Müzəffər_Tağızadə_Texniki_Sənəd.pdf — technical document (AZ)
 
 docs/Müzəffər_Tağızadə_Texniki_Sənəd_EN.pdf — technical document (EN)
 
-docs/Müzəffər_Tağızadə_Danışıq_Mətni.pdf — speech script
 
-docs/logs/ — 5 test logs
 
 Known Limitations
 POSIX port stack warning (pthread_attr_setstack) — not on real hardware
