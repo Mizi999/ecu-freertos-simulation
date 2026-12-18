@@ -81,7 +81,7 @@ inc/
 ├── sensor_sim.h
 └── FreeRTOSConfig.h
 
-docs/                → presentation, technical documents, speech script, logs
+docs/                → presentation, technical documents
 CMakeLists.txt
 README.md
 Diagnostic Codes
