@@ -1,0 +1,14 @@
+# Build
+build/
+*.o
+*.out
+
+# FreeRTOS-Kernel (git clone ilə yüklənir)
+FreeRTOS-Kernel/
+
+# IDE
+.vscode/
+*.swp
+
+# Logs (istəsən saxla, istəsən sil)
+# logs/
